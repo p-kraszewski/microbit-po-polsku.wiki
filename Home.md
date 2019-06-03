@@ -1,0 +1,1 @@
+Witaj na stronach wiki poświęconych [micro:bit](https://microbit.org/).
